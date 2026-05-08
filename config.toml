@@ -1,0 +1,47 @@
+[server]
+# endpoint = "opc.tcp://127.0.0.1:49320"
+# endpoint = "opc.tcp://10.11.22.13:49320"
+endpoint = "opc.tcp://172.31.254.86:48010"
+timeout = 10
+username = "Admin"
+password = "abc!123456"
+policy = "Basic128Rsa15"           # auto/none/Basic128Rsa15/Basic256/Basic256Sha256
+security_mode = "signandencrypt"    # auto/none/sign/signandencrypt
+cert_file = "client_cert.pem"
+key_file = "client_key_pkcs8.pem"
+
+# KEPServer
+
+# [[scan]]
+# root_node = "ns=2;s=模拟器示例.函数"
+# output_file = "模拟器示例.函数.csv"
+# max_depth = 1  # 最大扫描深度, 0表示不限制
+
+# [[scan]]
+# root_node = "ns=2;s=模拟器示例"
+# output_file = "模拟器示例.csv"
+# max_depth = 2  # 最大扫描深度, 0表示不限制
+
+# [[scan]]
+# root_node = "ns=2;s=da.ttt"
+# output_file = "da.ttt.csv"
+# max_depth = 1  # 最大扫描深度, 0表示不限制
+
+# SYG
+
+# [[scan]]
+# root_node = "ns=2;s=压风系统.Device1"
+# output_file = "压风系统.Device1.csv"
+# max_depth = 1  # 最大扫描深度, 0表示不限制
+
+# [[scan]]
+# root_node = "ns=2;s=压风系统"
+# output_file = "压风系统.csv"
+# max_depth = 3  # 最大扫描深度, 0表示不限制
+
+
+# 冀旭平台
+[[scan]]
+root_node = "ns=100;s=DbUnit_001"
+output_file = "DbUnit_001.csv"
+max_depth = 0  # 最大扫描深度, 0表示不限制
